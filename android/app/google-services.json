@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "400307517026",
+    "project_id": "herody-a5b7a",
+    "storage_bucket": "herody-a5b7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400307517026:android:3d21c216ecac65f3a4433b",
+        "android_client_info": {
+          "package_name": "com.example.herody_task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZICQULyOUiz-DJtgNnZCqwAMer3zlZ44"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
